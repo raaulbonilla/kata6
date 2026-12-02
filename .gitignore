@@ -44,3 +44,8 @@ temp/
 
 ### Mac OS ###
 .DS_Store
+
+### SQLite ###
+/people.db
+/people.db.*
+/people.db-*
